@@ -229,7 +229,7 @@ services:
       - traefik.http.routers.$PROJECT-nginx.rule=Host(`$DOMAIN`) || $ALTERNATE_DOMAINS_TRAEFIK
     logging: *limited_logging
   traefik:
-    image: traefik:3.7.17
+    image: traefik:3.8.0
     container_name: traefik
     environment:
       TZ: $TZ

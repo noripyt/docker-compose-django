@@ -1,4 +1,4 @@
-FROM nginx:1.30.6-alpine-slim
+FROM nginx:1.30.8-alpine-slim
 
 ARG PROJECT
 ARG DJANGO_ROOT
